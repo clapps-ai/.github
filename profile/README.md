@@ -6,10 +6,10 @@
   </picture>
 </p>
 
-<h3 align="center">Micro-aplicaciones operativas con IA aplicada · Listas en 14 días</h3>
+<h3 align="center">Software e IA que fluyen al ritmo de tu negocio.</h3>
 
 <p align="center">
-  Eliminamos el trabajo manual repetitivo mediante software satélite con IA y WhatsApp, sin migraciones traumáticas ni reemplazar tu sistema contable.
+  Diseñar software a medida e IA que se adaptan a cómo ya trabaja cada empresa, devolviéndole control auditable sobre su operación diaria y respaldo frente a la normativa ecuatoriana, sin fricción ni cambios traumáticos.
 </p>
 
 <p align="center">
